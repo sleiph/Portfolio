@@ -9,7 +9,7 @@ export default function ProtetorDeTela() {
   const idleTimerRef = useRef(null);
   const animationFrameRef = useRef(null);
   const fadeIntervalRef = useRef(null);
-  const IDLE_TIMEOUT = 2 * 60 * 1000; // 2 minutos
+  const IDLE_TIMEOUT = 3 * 60 * 1000; // 3 minutos
 
   const resetIdleTimer = () => {
     if (idleTimerRef.current) {

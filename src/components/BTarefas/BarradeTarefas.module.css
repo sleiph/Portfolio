@@ -60,16 +60,24 @@
     flex-grow: 1;
     margin-left: 5px;
     margin-right: 5px;
-    overflow-x: hidden;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
     gap: 2px;
+}
+
+.janelasContainer::-webkit-scrollbar {
+    display: none;
 }
 
 .janelaBtn {
     display: flex;
     align-items: center;
     height: 29px;
-    min-width: 150px;
+    min-width: 120px;
     max-width: 200px;
+    flex-shrink: 0;
     padding: 0 5px;
     background-color: var(--janela);
     border-style: solid;
@@ -96,12 +104,109 @@
     text-overflow: ellipsis;
 }
 
-.janelaBtn:active {
+.janelaBtn:active, .janelaBtnAtivo {
     border-top-color: #222;
     border-left-color: #222;
     border-right-color: white;
     border-bottom-color: white;
     padding: 1px 4px 0 6px;
+    font-weight: bold;
+}
+
+.scrollBtn, .overflowBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 29px;
+    min-width: 22px;
+    padding: 0 5px;
+    background-color: var(--janela);
+    border-style: solid;
+    border-width: 2px;
+    border-top-color: white;
+    border-left-color: white;
+    border-right-color: #222;
+    border-bottom-color: #222;
+    cursor: pointer;
+    font-size: var(--text_size, small);
+    font-weight: bold;
+    color: black;
+    user-select: none;
+    flex-shrink: 0;
+}
+
+.scrollBtn:active, .overflowBtn:active, .overflowBtnAtivo {
+    border-top-color: #222;
+    border-left-color: #222;
+    border-right-color: white;
+    border-bottom-color: white;
+}
+
+.overflowMenudiv {
+    position: absolute;
+    bottom: 38px;
+    right: 80px;
+    background: var(--janela);
+    min-width: 180px;
+    max-width: 260px;
+    font-size: var(--text_size, small);
+    border-style: solid;
+    border-width: 2px;
+    border-top-color: white;
+    border-left-color: white;
+    border-right-color: #222;
+    border-bottom-color: #222;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    z-index: 1001;
+}
+
+.overflowMenutitle {
+    background: var(--titulo_janela);
+    color: white;
+    font-weight: bold;
+    padding: 3px 8px;
+    font-size: var(--text_size, small);
+}
+
+.overflowMenudiv ul {
+    list-style: none;
+    margin: 0;
+    padding: 2px 0;
+}
+
+.overflowMenudiv ul li {
+    display: flex;
+    align-items: center;
+    padding: 4px 8px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.overflowMenudiv ul li img {
+    width: 16px;
+    height: 16px;
+    margin-right: 8px;
+}
+
+.overflowMenudiv ul li span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    flex-grow: 1;
+}
+
+.overflowMenudiv ul li:hover {
+    background-color: var(--titulo_janela);
+    color: white;
+}
+
+.overflowItemAtivo {
+    font-weight: bold;
+}
+
+.checkmark {
+    margin-left: 8px;
+    font-weight: bold;
+    flex-grow: 0 !important;
 }
 
 .startmenudiv {
