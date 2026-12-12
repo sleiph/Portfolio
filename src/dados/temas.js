@@ -76,7 +76,7 @@ export const TEMAS = {
     icone: '/img/icn/huehuebr.gif',
     cores: {
       titulo_janela: '#0000a0',
-      fundo_janela: '#ffff00',
+      fundo_janela: '#ffff80',
       fundo: '#008040'
     }
   },
