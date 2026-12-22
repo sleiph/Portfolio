@@ -39,13 +39,13 @@ export const POSTS_DATA = {
     },
     nedankinde: {
         nome: 'nedankinde',
-        icone: '/img/dsn/nedankinde.png',
+        icone: '/img/dsn/thumbs/nedankinde.webp',
         conteudo: <img src='/img/dsn/nedankinde.png' />,
         isRaiz: false
     },
     mutarelli: {
         nome: 'mutarelli',
-        icone: '/img/dsn/mutarelli.jpg',
+        icone: '/img/dsn/thumbs/mutarelli.webp',
         conteudo:
             <a href='https://www.behance.net/gallery/59384263/Quero-ser-Lourenco-Mutarelli'>
                 <img src='/img/dsn/mutarelli.jpg' />
@@ -54,13 +54,13 @@ export const POSTS_DATA = {
     },
     h2: {
         nome: 'h2',
-        icone: '/img/dsn/h2.jpg',
+        icone: '/img/dsn/thumbs/h2.webp',
         conteudo: <img src='/img/dsn/h2.jpg' />,
         isRaiz: false
     },
     vikings: {
         nome: 'vikings',
-        icone: '/img/dsn/vikings.jpg',
+        icone: '/img/dsn/thumbs/vikings.webp',
         conteudo:
             <a href='https://www.deviantart.com/sleiph/art/Vikings-605260538'>
                 <img src='/img/dsn/vikings.jpg' />
@@ -69,7 +69,7 @@ export const POSTS_DATA = {
     },
     daytona: {
         nome: 'daytona',
-        icone: '/img/dsn/daytona.png',
+        icone: '/img/dsn/thumbs/daytona.webp',
         conteudo:
             <a href='https://www.deviantart.com/sleiph/art/Daytona-845558314'>
                 <img src='/img/dsn/daytona.png' />
@@ -78,7 +78,7 @@ export const POSTS_DATA = {
     },
     iguacu: {
         nome: 'iguacu',
-        icone: '/img/dsn/iguacu.jpg',
+        icone: '/img/dsn/thumbs/iguacu.webp',
         conteudo:
             <a href='https://www.artstation.com/artwork/YdaEK'>
                 <img src='/img/dsn/iguacu.jpg' />
@@ -87,7 +87,7 @@ export const POSTS_DATA = {
     },
     lupus: {
         nome: 'lupus',
-        icone: '/img/dsn/lupus.jpg',
+        icone: '/img/dsn/thumbs/lupus.webp',
         conteudo:
             <a href='https://www.deviantart.com/sleiph/art/Lupus-dei-606614577'>
                 <img src='/img/dsn/lupus.jpg' />
@@ -96,7 +96,7 @@ export const POSTS_DATA = {
     },
     caliban: {
         nome: 'caliban',
-        icone: '/img/dsn/caliban.jpg',
+        icone: '/img/dsn/thumbs/caliban.webp',
         conteudo:
             <a href='https://www.deviantart.com/sleiph/art/Dreadful-Caliban-482397424'>
                 <img src='/img/dsn/caliban.jpg' />
@@ -105,7 +105,7 @@ export const POSTS_DATA = {
     },
     thomassons: {
         nome: 'thomassons',
-        icone: '/img/dsn/thomassons.jpg',
+        icone: '/img/dsn/thumbs/thomassons.webp',
         conteudo:
             <a href='https://www.deviantart.com/sleiph/art/Thomassons-483662972'>
                 <img src='/img/dsn/thomassons.jpg' />
@@ -114,7 +114,7 @@ export const POSTS_DATA = {
     },
     expressionist: {
         nome: 'expressionist',
-        icone: '/img/dsn/expressionist.jpg',
+        icone: '/img/dsn/thumbs/expressionist.webp',
         conteudo:
             <a href='https://www.deviantart.com/sleiph/art/Expressionist-482396606'>
                 <img src='/img/dsn/expressionist.jpg' />

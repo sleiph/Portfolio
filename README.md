@@ -34,19 +34,3 @@ npm run dev
 ### Correções
 
 - `Hydration failed because the server rendered HTML didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:`
-
-
-### Melhorias
-
-- se a cor de fundo for clara, texto fica preto
-- melhorar o protetor de tela pra ser um [texto 3d](https://www.youtube.com/watch?v=qrqcVjf1nRs)
-- adicionar mais protetores de tela
-- adicionar grandiente pro picker de cores
-- Opção pra escolher um tema (natal, halloween, ...) nas 'config'
-- Opção pra escolher um protetor de tela
-- Desenhar uns fundos de tela [bem psicodélicos](https://everydaylouie.itch.io/kidpix)
-- Botão nas configurações pra mudar a cor dos textos e títulos
-- Adaptar os tamanhos das divs pros textos grandes
-- redimensionar janelas
-- adicionar os subdominios do site como icones
-- gerar miniaturas menores para a galeria de desenhos. O componente exibe as imagens em apenas 48 × 46 px, mas carrega os arquivos originais — alguns têm mais de 1,5 MB, como daytona.png. Miniaturas em WebP reduziriam o carregamento da galeria; a versão original poderia abrir quando a pessoa selecionar um desenho.
