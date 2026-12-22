@@ -34,7 +34,3 @@ npm start
 ```
 
 ![Eu em 256x256px](/public/img/eu_16-16.gif)
-
-
-## Coisas pra fazer
-
