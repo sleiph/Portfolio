@@ -48,3 +48,5 @@ npm run dev
 - Botão nas configurações pra mudar a cor dos textos e títulos
 - Adaptar os tamanhos das divs pros textos grandes
 - redimensionar janelas
+- adicionar os subdominios do site como icones
+- gerar miniaturas menores para a galeria de desenhos. O componente exibe as imagens em apenas 48 × 46 px, mas carrega os arquivos originais — alguns têm mais de 1,5 MB, como daytona.png. Miniaturas em WebP reduziriam o carregamento da galeria; a versão original poderia abrir quando a pessoa selecionar um desenho.
