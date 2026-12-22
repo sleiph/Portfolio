@@ -11,19 +11,26 @@ Alguns ícones de [gifCities](https://gifcities.org/).
 
 ## Comandos
 
+Pré-requisito: Node.js 20.9 ou mais recente (versão exigida pelo Next.js 16).
+
 Pra instalar os pacotes:
 ```bash
-npm install
+npm ci
 ```
 
 Pra buildar o projeto:
 ```bash
-npm build
+npm run build
 ```
 
-Pra compilar e rodar:
+Pra compilar e rodar em desenvolvimento:
 ```bash
 npm run dev
+```
+
+Pra rodar a build de produção:
+```bash
+npm start
 ```
 
 ![Eu em 256x256px](/public/img/eu_16-16.gif)
