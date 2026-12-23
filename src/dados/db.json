@@ -122,7 +122,7 @@
   ],
   "formacoes" : [
     {
-      "nome": "Análise de Sistemas",
+      "nome": "ADS",
       "facul": "FATEC Guarulhos",
       "estado": "concluído"
     },
@@ -132,7 +132,7 @@
       "estado": "concluído"
     },
     {
-      "nome": "Desenho Industrial",
+      "nome": "Design",
       "facul": "São Judas Tadeu",
       "estado": "concluído"
     }
