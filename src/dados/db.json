@@ -30,10 +30,10 @@
       "link": "https://github.com/sleiph/Fipezap"
     },
     {
-      "nome": "Milton.io",
-      "tecnologia": "Kotlin",
-      "framework": "Android Studio",
-      "link": "https://github.com/sleiph/Miltonio"
+      "nome": "RicardoAwards",
+      "tecnologia": "Python",
+      "framework": "Django",
+      "link": "https://github.com/sleiph/ricardoawards"
     }
   ],
   "projetos_old" : [
@@ -204,11 +204,6 @@
       "nome": "itch.io",
       "icone": "/img/icn/itch.png",
       "link": "https://harpo.itch.io"
-    },
-    {
-      "nome": "LinkedIn",
-      "icone": "/img/icn/linkedin.png",
-      "link": "https://www.linkedin.com/in/ricardo-gomes-aa40a51b1/"
     }
   ],
   "desenhos" : [
@@ -268,6 +263,14 @@
     },
     {
       "nome": "avataresGmail",
+      "icone": "/img/doc.png"
+    },
+    {
+      "nome": "linkedin",
+      "icone": "/img/icn/linkedin.png"
+    },
+    {
+      "nome": "miltonio",
       "icone": "/img/doc.png"
     }
   ]

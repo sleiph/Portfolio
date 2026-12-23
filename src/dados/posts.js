@@ -138,6 +138,14 @@ export const POSTS_DATA = {
         </a>,
         isRaiz: false
     },
+    linkedin: {
+        nome: 'linkedin',
+        icone: '/img/icn/linkedin.png',
+        conteudo: <a href="https://www.rhnossa.com.br/linkedisney-excesso-de-positividade-pode-prejudicar-reputacao-profissional/">
+            <img src="/img/linkedisney.jpeg" alt="meme de LinkeDisney" />
+        </a>,
+        isRaiz: false
+    },
     config: {
         nome: 'config',
         icone: '/img/config.png',
@@ -206,6 +214,17 @@ export const POSTS_DATA = {
             <br></br>
             <p>tecnologia: C#, .NET Framework</p>
             <a href="https://github.com/sleiph/GmailAvatar"><h3>link pro Github</h3></a>
+        </div>,
+        isRaiz: false
+    },
+    miltonio: {
+        nome: 'miltonio',
+        icone: '/img/doc.png',
+        conteudo: <div className={stylesArtigo.descricaodiv}>
+            <h3>Milton.io</h3>
+            <br></br>
+            <p>tecnologia: Kotlin, Android Studio</p>
+            <a href="https://github.com/sleiph/Miltonio"><h3>link pro Github</h3></a>
         </div>,
         isRaiz: false
     }
