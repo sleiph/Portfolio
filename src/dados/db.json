@@ -50,9 +50,24 @@
       "cargo": "7 anos de experiência"
     },
     {
+      "nome": "elinduxusEstagiario",
+      "empresa": "Élin Duxus",
+      "cargo": "estagiário - 0.5 ano"
+    },
+    {
+      "nome": "elinduxusProgramador",
+      "empresa": "Élin Duxus",
+      "cargo": "programador - 1.5 ano"
+    },
+    {
       "nome": "elinduxusJunior",
       "empresa": "Élin Duxus",
-      "cargo": "programador júnior - atual"
+      "cargo": "analista júnior - 2 anos"
+    },
+    {
+      "nome": "elinduxusPleno",
+      "empresa": "Élin Duxus",
+      "cargo": "analista pleno - 1 ano"
     }
   ],
   "tecnologias" : [

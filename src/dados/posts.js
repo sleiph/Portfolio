@@ -192,7 +192,17 @@ export const POSTS_DATA = {
         conteudo: <div className={stylesArtigo.descricaodiv}>
             <a href="https://www.duxus.com.br"><h3>Élin Duxus - Estagiário</h3></a>
             <br></br>
-            <p>Desenvolvimento e Manutenção de aplicações Java de risco bancário. Criação de testes, refatoração de código, backend, frontend, banco de dados, tudo que é problema.</p>
+            <p>Manutenção de aplicações Java de risco bancário. Criação de testes, refatoração de código, backend, frontend, banco de dados, tudo que é problema.</p>
+        </div>,
+        isRaiz: false
+    },
+    elinduxusProgramador: {
+        nome: 'elinduxusProgramador',
+        icone: '/img/doc.png',
+        conteudo: <div className={stylesArtigo.descricaodiv}>
+            <a href="https://www.duxus.com.br"><h3>Élin Duxus - Programador</h3></a>
+            <br></br>
+            <p>Manutenção de aplicações Java de risco bancário. Debugar o sistema, leitura e criação de arquivos de logs, refatoração de código, backend, frontend, banco de dados, o mesmo que eu fazia como estagiário, mas agora 8 horas por dia.</p>
         </div>,
         isRaiz: false
     },
@@ -200,9 +210,19 @@ export const POSTS_DATA = {
         nome: 'elinduxusJunior',
         icone: '/img/doc.png',
         conteudo: <div className={stylesArtigo.descricaodiv}>
-            <a href="https://www.duxus.com.br"><h3>Élin Duxus - Programador Júnior</h3></a>
+            <a href="https://www.duxus.com.br"><h3>Élin Duxus - Analista Júnior</h3></a>
             <br></br>
-            <p>Desenvolvimento e Manutenção de aplicações Java de risco bancário. Criação de testes, refatoração de código, backend, frontend, banco de dados, o mesmo que eu fazia como estagiário, mas agora 8 horas por dia.</p>
+            <p>Desenvolvimento e Manutenção de aplicações Java de risco bancário. Passei a revisar o código de outros desenvolvedores, testar soluções, sugerir melhoras e era também responsável por entregar funcionalidades aos clientes.</p>
+        </div>,
+        isRaiz: false
+    },
+    elinduxusPleno: {
+        nome: 'elinduxusPleno',
+        icone: '/img/doc.png',
+        conteudo: <div className={stylesArtigo.descricaodiv}>
+            <a href="https://www.duxus.com.br"><h3>Élin Duxus - Analista Pleno</h3></a>
+            <br></br>
+            <p>Desenvolvimento e Manutenção de aplicações Java de risco ambiental para bancos. Fiquei responsável por uma equipe de desenvolvedores, criava novas tarefas, alinhava entregas com a diretoria e equipes de negócio e infraestrutura, organizava Sprints e coordenava a integração com os outros times de desenvolvimento.</p>
         </div>,
         isRaiz: false
     },
